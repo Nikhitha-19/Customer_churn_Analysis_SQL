@@ -1,0 +1,52 @@
+# Final Business Summary – Customer Churn Analysis
+
+## Overall Business Performance
+
+The dataset contains 7,043 customers, of whom 1,869 discontinued their services and 5,174 remained.
+
+- **Overall Churn Rate:** 26.54%
+- **Retention Rate:** 73.46%
+- **Average Monthly Charges:** 64.76
+- **Average Total Charges:** 2,283.30
+
+## Major Business Findings
+
+| Business Area | Key Finding |
+|---|---|
+| Contract Type | Month-to-month customers had the highest churn rate at 42.71%. |
+| Payment Method | Electronic check users had the highest churn rate at 45.29%. |
+| Technical Support | Customers without technical support had a churn rate of 41.64%. |
+| Customer Tenure | Customers in their first 12 months had the highest churn rate at 47.44%. |
+| Senior Citizens | Senior citizens had a churn rate of 41.68%, compared with 23.61% for non-senior citizens. |
+| Monthly Charges | Churned customers paid an average of 74.44 per month, compared with 61.27 for retained customers. |
+| Customer Loyalty | Retained customers had an average tenure of 37.57 months, compared with 17.98 months for churned customers. |
+
+## Business Recommendations
+
+**1. Improve Early Customer Retention**
+
+The 0–12-month customer segment has the highest churn rate. Introduce onboarding programs, early engagement campaigns, and follow-up support.
+
+**2. Encourage Long-Term Contracts**
+
+Month-to-month customers show significantly higher churn. Consider suitable discounts, loyalty benefits, and incentives for one-year or two-year contracts.
+
+**3. Improve Payment Experience**
+
+Electronic check users have the highest observed churn rate. Investigate payment-related customer experiences and promote convenient payment alternatives.
+
+**4. Strengthen Technical Support**
+
+Customers without technical support have higher churn. Improve support accessibility and communicate the benefits of available support services.
+
+**5. Review Pricing and Service Packages**
+
+Churned customers have higher average monthly charges. Review pricing structures and offer plans that better match customer usage and budgets.
+
+## Final Conclusion
+
+The analysis indicates that customer churn is associated with contract type, payment method, technical support availability, customer tenure, and monthly charges.
+
+The business should prioritize early-stage customer engagement, improve service support, review pricing, and encourage long-term contracts to strengthen customer retention.
+
+These findings identify associations in the dataset; they do not independently establish the causes of customer churn.
